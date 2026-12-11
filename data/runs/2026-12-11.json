@@ -1,0 +1,331 @@
+{
+  "period": "2026-12-11",
+  "runAt": "2026-12-11T10:56:11.000Z",
+  "samples": 5,
+  "source": "pagespeed-insights",
+  "lighthouseVersion": "13.7.0",
+  "runner": {
+    "ci": "github-actions",
+    "commit": "819cc92b43c79af66d7d8410f25027f25952a760"
+  },
+  "targets": {
+    "landing": {
+      "label": "Hotel landing",
+      "url": "https://www.tiket.com/id-id/hotel",
+      "formFactors": {
+        "mobile": {
+          "metrics": {
+            "lcp": {
+              "median": 3981,
+              "min": 2327,
+              "max": 4082,
+              "samples": 5
+            },
+            "cls": {
+              "median": 0.0081,
+              "min": 0.0041,
+              "max": 0.0081,
+              "samples": 5
+            },
+            "fcp": {
+              "median": 922,
+              "min": 919,
+              "max": 983,
+              "samples": 5
+            },
+            "ttfb": {
+              "median": 4,
+              "min": 3,
+              "max": 24,
+              "samples": 5
+            },
+            "tbt": {
+              "median": 1373,
+              "min": 998,
+              "max": 2958,
+              "samples": 5
+            },
+            "speedIndex": {
+              "median": 9271,
+              "min": 7507,
+              "max": 10510,
+              "samples": 5
+            },
+            "perfScore": {
+              "median": 58,
+              "min": 54,
+              "max": 60,
+              "samples": 5
+            }
+          },
+          "inp": {},
+          "context": null,
+          "sampleCount": 5,
+          "errors": []
+        },
+        "desktop": {
+          "metrics": {
+            "lcp": {
+              "median": 1329,
+              "min": 999,
+              "max": 1578,
+              "samples": 5
+            },
+            "cls": {
+              "median": 0.0006,
+              "min": 0.0006,
+              "max": 0.0078,
+              "samples": 5
+            },
+            "fcp": {
+              "median": 639,
+              "min": 596,
+              "max": 711,
+              "samples": 5
+            },
+            "ttfb": {
+              "median": 905,
+              "min": 102,
+              "max": 985,
+              "samples": 5
+            },
+            "tbt": {
+              "median": 1200,
+              "min": 450,
+              "max": 4512,
+              "samples": 5
+            },
+            "speedIndex": {
+              "median": 4039,
+              "min": 2411,
+              "max": 7290,
+              "samples": 5
+            },
+            "perfScore": {
+              "median": 58,
+              "min": 56,
+              "max": 70,
+              "samples": 5
+            }
+          },
+          "inp": {},
+          "context": null,
+          "sampleCount": 5,
+          "errors": []
+        }
+      }
+    },
+    "srp": {
+      "label": "Hotel SRP (Bandung)",
+      "url": "https://www.tiket.com/id-id/hotel/search?room=1&adult=1&type=CITY&q=Bandung&label=CITY&id=bandung-108001534490276290",
+      "formFactors": {
+        "mobile": {
+          "metrics": {
+            "lcp": {
+              "median": 13512,
+              "min": 12250,
+              "max": 13874,
+              "samples": 5
+            },
+            "cls": {
+              "median": 0.2654,
+              "min": 0.2654,
+              "max": 0.3845,
+              "samples": 5
+            },
+            "fcp": {
+              "median": 920,
+              "min": 915,
+              "max": 935,
+              "samples": 5
+            },
+            "ttfb": {
+              "median": 55,
+              "min": 2,
+              "max": 72,
+              "samples": 5
+            },
+            "tbt": {
+              "median": 1036,
+              "min": 847,
+              "max": 2765,
+              "samples": 5
+            },
+            "speedIndex": {
+              "median": 14000,
+              "min": 12801,
+              "max": 15722,
+              "samples": 5
+            },
+            "perfScore": {
+              "median": 27,
+              "min": 22,
+              "max": 32,
+              "samples": 5
+            }
+          },
+          "inp": {},
+          "context": null,
+          "sampleCount": 5,
+          "errors": []
+        },
+        "desktop": {
+          "metrics": {
+            "lcp": {
+              "median": 3004,
+              "min": 2926,
+              "max": 3958,
+              "samples": 5
+            },
+            "cls": {
+              "median": 0.1036,
+              "min": 0.0869,
+              "max": 0.1038,
+              "samples": 5
+            },
+            "fcp": {
+              "median": 645,
+              "min": 605,
+              "max": 653,
+              "samples": 5
+            },
+            "ttfb": {
+              "median": 914,
+              "min": 105,
+              "max": 962,
+              "samples": 5
+            },
+            "tbt": {
+              "median": 591,
+              "min": 396,
+              "max": 4172,
+              "samples": 5
+            },
+            "speedIndex": {
+              "median": 4614,
+              "min": 4196,
+              "max": 8002,
+              "samples": 5
+            },
+            "perfScore": {
+              "median": 48,
+              "min": 37,
+              "max": 54,
+              "samples": 5
+            }
+          },
+          "inp": {},
+          "context": null,
+          "sampleCount": 5,
+          "errors": []
+        }
+      }
+    },
+    "pdp": {
+      "label": "Hotel PDP (Aston Anyer Beach)",
+      "url": "https://www.tiket.com/id-id/hotel/indonesia/aston-anyer-beach-hotel-112001545187309377",
+      "formFactors": {
+        "mobile": {
+          "metrics": {
+            "lcp": {
+              "median": 2552,
+              "min": 2552,
+              "max": 5301,
+              "samples": 5
+            },
+            "cls": {
+              "median": 0.1172,
+              "min": 0.104,
+              "max": 0.1172,
+              "samples": 5
+            },
+            "fcp": {
+              "median": 1274,
+              "min": 1248,
+              "max": 1276,
+              "samples": 5
+            },
+            "ttfb": {
+              "median": 118,
+              "min": 76,
+              "max": 377,
+              "samples": 5
+            },
+            "tbt": {
+              "median": 1012,
+              "min": 590,
+              "max": 2100,
+              "samples": 5
+            },
+            "speedIndex": {
+              "median": 9776,
+              "min": 8360,
+              "max": 11576,
+              "samples": 5
+            },
+            "perfScore": {
+              "median": 56,
+              "min": 46,
+              "max": 70,
+              "samples": 5
+            }
+          },
+          "inp": {},
+          "context": null,
+          "sampleCount": 5,
+          "errors": []
+        },
+        "desktop": {
+          "metrics": {
+            "lcp": {
+              "median": 975,
+              "min": 975,
+              "max": 1564,
+              "samples": 5
+            },
+            "cls": {
+              "median": 0.1044,
+              "min": 0.0923,
+              "max": 0.1164,
+              "samples": 5
+            },
+            "fcp": {
+              "median": 721,
+              "min": 699,
+              "max": 913,
+              "samples": 5
+            },
+            "ttfb": {
+              "median": 840,
+              "min": 750,
+              "max": 1035,
+              "samples": 5
+            },
+            "tbt": {
+              "median": 890,
+              "min": 410,
+              "max": 1820,
+              "samples": 5
+            },
+            "speedIndex": {
+              "median": 4423,
+              "min": 3470,
+              "max": 5651,
+              "samples": 5
+            },
+            "perfScore": {
+              "median": 56,
+              "min": 53,
+              "max": 68,
+              "samples": 5
+            }
+          },
+          "inp": {},
+          "context": null,
+          "sampleCount": 5,
+          "errors": []
+        }
+      }
+    }
+  }
+}
